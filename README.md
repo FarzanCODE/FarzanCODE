@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Farzan%20Farooquee&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=60&descSize=16&color=0:0f172a,55:1d4ed8,100:0891b2" width="100%" alt="Md Farzan Farooquee profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Md%20Farzan%20Farooquee&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=60&descSize=16&color=0:0f172a,55:1d4ed8,100:0891b2" width="100%" alt="Md Farzan Farooquee profile banner" />
   <p>
     <a href="https://linkedin.com/in/md-farzan-farooquee"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" /></a>
     <a href="mailto:farzan.farooquee@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
