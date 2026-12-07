@@ -52,7 +52,7 @@ I'm a Computer Science undergraduate at **IIIT Bhubaneswar** (2023–2027), inte
     </td>
     <td width="50%" valign="top">
       <h3>🛣️ <a href="https://github.com/FarzanCODE/Highway_management_system">Highway Management System</a></h3>
-      A TypeScript project. Explore the repository for its implementation and features.
+      A cloud-based RFID toll system that automates prepaid toll payments, manages plazas and users, and ensures secure, duplicate-free transactions with complete financial auditing.
       <br/><br/>
       <sub>TypeScript</sub>
     </td>
