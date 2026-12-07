@@ -26,7 +26,7 @@ I'm a Computer Science undergraduate at **IIIT Bhubaneswar** (2023–2027), inte
 
 **Also familiar with:** REST APIs · JWT · OAuth 2.0 · Passport.js · Razorpay · Cloudinary
 
-## Selected projects
+## Major Projects
 
 <table>
   <tr>
